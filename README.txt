@@ -1,20 +1,11 @@
-BAKHTAWAR SARFRAZ — REVISED PORTFOLIO
+BAKHTAWAR SARFRAZ — PORTFOLIO WEBSITE
 
-Upload the CONTENTS of this folder to the root of your existing GitHub repository.
-Keep index.html, project-student-hub.html, assets/ and certificates/ at the same level.
-Do NOT upload the ZIP itself or nest the folder inside another folder.
+Upload the CONTENTS of this folder to the ROOT of your GitHub repository (not the ZIP itself).
+Keep index.html, project-student-hub.html, one-million-prompters-certificate.pdf, and the assets folder together at the repository root.
 
-Files:
-- index.html: responsive portfolio homepage with embedded CSS and JavaScript
-- project-student-hub.html: detailed Student Hub case study
-- assets/: original illustrative project preview and favicon
-- certificates/: One Million Prompters certificate PDF
+The certificate link in index.html points to the root-level file:
+one-million-prompters-certificate.pdf
 
-Identity: Curious Builder.
-The portfolio presents a current student profile, personal projects, skill self-assessments, a developing research practice, presentation experience and an independent book project in progress.
+The Bookmint link opens the Bookmint writing and book-formatting workspace. It is NOT a public link to the manuscript. The manuscript is not publicly hosted in the supplied URL.
 
-The Student Hub feature statuses are self-reported: Dashboard and Study Analysis are partially working; other listed features are reported as working. The preview graphic is illustrative, not a real screenshot.
-
-Skills are presented as self-assessed, not as formal credentials. CSS and JavaScript are not listed as skills.
-
-GitHub Pages: main branch, /(root).
+After upload, wait for GitHub Pages to finish deploying, then refresh your portfolio site.
